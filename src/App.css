@@ -1,0 +1,32 @@
+.Card{
+    background-color:#fff;
+    width:300px;
+    margin:70px auto;
+    padding:30px;
+    text-align:center;
+    box-shadow:5px 5px 15px gray;
+    border-radius:10px;
+}
+.Card img{
+    border-radius:100%;
+}
+.titulo{
+    margin-bottom:34px;
+    font-size:30px;
+}
+.descripcion{
+    font-size:18px;
+    margin-bottom:30px;
+}
+.boton{
+    background-color:orange;
+    color:white;
+    padding:10px 20px;
+    border:2px solid white;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+.boton:hover{
+    background-color: rgb(251, 194, 88);
+}
